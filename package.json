@@ -1,0 +1,15 @@
+{
+  "name": "devtree",
+  "version": "1.0.0",
+  "description": "Proyecto de devtree del curso de Juan de la Torre, express y typescript",
+  "license": "ISC",
+  "author": "Jesús Alberto Rodriguez Puertos && Juan de la Toree",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
